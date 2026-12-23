@@ -87,6 +87,28 @@
           "completed": false
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "percent_completed": 75.0,
+      "goals": [
+        {
+          "title": "Weigh myself in the morning",
+          "completed": true
+        },
+        {
+          "title": "Only eating things from grocery store",
+          "completed": true
+        },
+        {
+          "title": "No treats",
+          "completed": false
+        },
+        {
+          "title": "No eating after 8:00 PM",
+          "completed": true
+        }
+      ]
     }
   ],
   "detail": "full"
